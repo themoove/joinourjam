@@ -1,0 +1,4 @@
+{
+  "name": "joinourjam",
+  "install": "echo 'Static HTML site: no package.json, lockfile, or Node version pin. Nothing to install.'"
+}
